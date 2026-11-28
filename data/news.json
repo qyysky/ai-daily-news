@@ -1,86 +1,142 @@
 {
-  "updatedAt": "2026-11-27T09:30:09.194Z",
+  "updatedAt": "2026-11-28T08:43:35.516Z",
   "count": 120,
   "items": [
     {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Context Scaling: A New Frontier of AI Scaling",
-      "url": "https://arxiv.org/abs/2611.33160",
-      "source": "arXiv AI",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2611.33160v1 Announce Type: new Abstract: Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on and the context available when the system acts. Relevant user state, repository revisions, tool traces, sensor readin"
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+      "url": "https://www.qbitai.com/2026/11/513428.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-28T05:54:46.000Z",
+      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？"
     },
     {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "url": "https://arxiv.org/abs/2611.33161",
-      "source": "arXiv AI",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check. Each has a known weakness: an answer can be fluent but insecure, mat"
+      "id": "aHR0cHM6Ly90d2l0dGVyLmNvbS9zdXBl",
+      "title": "54% faster LLM token generation by removing the Linux OS and llama.cpp",
+      "url": "https://twitter.com/superalesha/status/2125682626056839259",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-28T05:30:51.000Z",
+      "summary": "9 points · 1 comments"
     },
     {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "url": "https://arxiv.org/abs/2611.33165",
-      "source": "arXiv AI",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and inter"
+      "id": "aHR0cHM6Ly9tbGhwLnN0YW5mb3JkLmVk",
+      "title": "Machine Learning from Human Preferences",
+      "url": "https://mlhp.stanford.edu/",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-28T01:59:52.000Z",
+      "summary": "1 points · 0 comments"
     },
     {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "General-Purpose Decision Models for AI Configuration Tuning",
-      "url": "https://arxiv.org/abs/2611.33190",
-      "source": "arXiv AI",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2611.33190v1 Announce Type: new Abstract: AI configuration tuning searches for settings that improve the performance of AI systems under a limited budget. Existing tuners use different sampling and search policies, making the choice of decision strategy central to both tuni"
+      "id": "aHR0cHM6Ly90d2l0dGVyLmNvbS9pbWp1",
+      "title": "Rumor: P equals NP and OpenAI was the lab that solved it",
+      "url": "https://twitter.com/imjustnewatai/status/2124999308298567840",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-27T22:40:16.000Z",
+      "summary": "13 points · 4 comments"
     },
     {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-      "url": "https://arxiv.org/abs/2611.33263",
-      "source": "arXiv AI",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2611.33263v1 Announce Type: new Abstract: The growing use of large language models (LLMs) for mental health support raises important safety concerns. Existing guard models primarily identify categories of harmful content, often overlooking the context needed to determine an"
+      "id": "aHR0cHM6Ly90aGVzb2FwYm94LmVtYWls",
+      "title": "I'm Scared of AI",
+      "url": "https://thesoapbox.email/archive/3",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-27T17:45:31.000Z",
+      "summary": "211 points · 247 comments"
     },
     {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
-      "url": "https://arxiv.org/abs/2611.33303",
-      "source": "arXiv AI",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2611.33303v1 Announce Type: new Abstract: Procedurally generated logic problems are used to both evaluate and train reasoning in language models. Their difficulty is usually set by planting a proof, that is, by sampling a proof of the desired depth and stating its premises "
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+      "url": "https://www.qbitai.com/2026/11/513352.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-27T14:07:33.000Z",
+      "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。"
     },
     {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-      "url": "https://arxiv.org/abs/2611.33304",
-      "source": "arXiv AI",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2611.33304v1 Announce Type: new Abstract: The Platonic Representation Hypothesis (PRH) posits that AI models converge toward a shared representation of the world, even when trained on different data modalities. Previous work has found evidence for the PRH in the activations"
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "source": "The Verge AI",
+      "publishedAt": "2026-11-27T14:00:00.000Z",
+      "summary": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on "
     },
     {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands",
-      "url": "https://arxiv.org/abs/2611.33322",
-      "source": "arXiv AI",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2611.33322v1 Announce Type: new Abstract: A language model can name a brand without classifying it correctly. This study measures these outcomes separately for 1,000 B2B SaaS brands across 333 product categories. On Gemma 4 12B, with no external retrieval, category prompts "
+      "id": "aHR0cHM6Ly9uZXdzLnNreS5jb20vc3Rv",
+      "title": "US Air Force's cloud computing platform hacked",
+      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-27T12:54:11.000Z",
+      "summary": "345 points · 210 comments"
     },
     {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Confidence scores for gated automation of large language models",
-      "url": "https://arxiv.org/abs/2611.33394",
-      "source": "arXiv AI",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2611.33394v1 Announce Type: new Abstract: AI agents built on large language models (LLMs) demonstrate strong capabilities in automated decision-making. However, LLMs may produce incorrect answers with high confidence, limiting their applicability in decisions that affect in"
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
+      "url": "https://www.qbitai.com/2026/11/513346.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-27T11:18:24.000Z",
+      "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证"
     },
     {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
-      "url": "https://arxiv.org/abs/2611.33402",
-      "source": "arXiv AI",
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "summary": "arXiv:2611.33402v1 Announce Type: new Abstract: AI models vary enormously in capability and price. Model routing exploits this by sending easier tasks to cheaper models. However, a single agentic task often combines easy and difficult subtasks, making one model choice for the ent"
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
+      "url": "https://www.qbitai.com/2026/11/513320.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-27T07:39:18.000Z",
+      "summary": "淡泊名利，实至名归🎉"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
+      "url": "https://www.qbitai.com/2026/11/513305.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-27T07:29:10.000Z",
+      "summary": "网页App双端亮出聊天账单"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
+      "url": "https://www.qbitai.com/2026/11/513227.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-27T07:01:20.000Z",
+      "summary": "地图能随时修，记忆能跨任务用"
+    },
+    {
+      "id": "aHR0cHM6Ly9jb25zdHJ1Y3QyMi5jb20v",
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-27T06:44:34.000Z",
+      "summary": "704 points · 289 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
+      "url": "https://www.qbitai.com/2026/11/513194.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-27T04:05:56.000Z",
+      "summary": "企业需要有用的 AI"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
+      "url": "https://www.qbitai.com/2026/11/513211.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-27T04:05:18.000Z",
+      "summary": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
+      "url": "https://www.qbitai.com/2026/11/513163.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-27T03:53:49.000Z",
+      "summary": "Quickwit查询总耗时降31%，最高降87%"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
+      "url": "https://www.qbitai.com/2026/11/513155.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-27T03:45:19.000Z",
+      "summary": "3D生成的竞争重点正在从“能看”转向“能用”"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -99,12 +155,12 @@
       "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%. The post Tencent Open-Sources DFly2: Speculative"
     },
     {
-      "id": "aHR0cHM6Ly9zY29sYXN0LmNvbQ",
-      "title": "Show HN: Scolast – AI tutor for autodidacts inspired by Bloom's 2 sigma problem",
-      "url": "https://scolast.com",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-27T00:43:12.000Z",
-      "summary": "1 points · 0 comments"
+      "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "source": "Hugging Face",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "summary": ""
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -120,7 +176,7 @@
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T21:47:45.000Z",
-      "summary": "656 points · 338 comments"
+      "summary": "1118 points · 518 comments"
     },
     {
       "id": "aHR0cHM6Ly9jaHJoZW5uaW5nLmNvbS9i",
@@ -128,7 +184,7 @@
       "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T19:04:50.000Z",
-      "summary": "77 points · 2 comments"
+      "summary": "145 points · 14 comments"
     },
     {
       "id": "aHR0cHM6Ly9kaXNlYXNlc2N1cmVkYnlh",
@@ -136,7 +192,7 @@
       "url": "https://diseasescuredbyai.com/",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T17:16:41.000Z",
-      "summary": "310 points · 189 comments"
+      "summary": "322 points · 198 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -160,7 +216,7 @@
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T09:44:23.000Z",
-      "summary": "327 points · 290 comments"
+      "summary": "421 points · 333 comments"
     },
     {
       "id": "aHR0cHM6Ly9taWNqbS5jb20vYmxvZy9v",
@@ -168,7 +224,7 @@
       "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T07:33:12.000Z",
-      "summary": "330 points · 338 comments"
+      "summary": "356 points · 358 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -184,7 +240,7 @@
       "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T03:36:58.000Z",
-      "summary": "486 points · 267 comments"
+      "summary": "510 points · 275 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -216,7 +272,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "source": "Hacker News",
       "publishedAt": "2026-11-25T21:18:02.000Z",
-      "summary": "671 points · 530 comments"
+      "summary": "684 points · 545 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -299,12 +355,20 @@
       "summary": "Laminar is an open-source asynchronous RL post-training framework from HKU and ByteDance Seed researchers. It decouples rollout, training and weight sync, and lifted Qwen3-Coder-30B-A3B to 52.2% on SWE-bench Verified. The post ByteDance Researchers Open-Sources Laminar, an Async "
     },
     {
+      "id": "aHR0cHM6Ly93d3cubWFyZ2luYWxpYS5u",
+      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-25T03:47:42.000Z",
+      "summary": "224 points · 84 comments"
+    },
+    {
       "id": "aHR0cHM6Ly93d3cucHJvb2ZhdGxhcy5h",
       "title": "Top open problems in mathematics ranked by LLM-assessed importance",
       "url": "https://www.proofatlas.ai/open-problems/",
       "source": "Hacker News",
       "publishedAt": "2026-11-25T03:01:36.000Z",
-      "summary": "105 points · 53 comments"
+      "summary": "105 points · 54 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -313,14 +377,6 @@
       "source": "Hugging Face",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "summary": ""
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZXZlcnlkZXYuYWkv",
-      "title": "T3 Code v0.1.11 sends hashed OpenAI and Claude account IDs at first launch",
-      "url": "https://www.everydev.ai/p/tool-t3-code-v0111-sends-hashed-openai-and-claude-account-ids-at-first-launch",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-24T23:51:09.000Z",
-      "summary": "10 points · 3 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -344,7 +400,7 @@
       "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
       "source": "Hacker News",
       "publishedAt": "2026-11-24T18:55:12.000Z",
-      "summary": "99 points · 97 comments"
+      "summary": "99 points · 98 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -371,20 +427,12 @@
       "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen. The move comes just months af"
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "Jensen Huang deepfakes are the hot new AI slop",
-      "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-24T16:30:00.000Z",
-      "summary": "Jensen Huang is partying it up in Ibiza. In a video with nearly 6 million views on Instagram, the former CEO of Nvidia is dancing in a crowded club, champagne glass in hand, still wearing his signature black leather jacket. Suddenly, from behind him, Alice Huang - the Chinese tec"
-    },
-    {
       "id": "aHR0cHM6Ly92YXJpZXR5LmNvbS8yMDI2",
       "title": "Tidal bans AI-generated music",
       "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
       "source": "Hacker News",
       "publishedAt": "2026-11-24T16:12:38.000Z",
-      "summary": "337 points · 344 comments"
+      "summary": "337 points · 346 comments"
     },
     {
       "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9k",
@@ -416,7 +464,7 @@
       "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
       "source": "Hacker News",
       "publishedAt": "2026-11-24T12:40:15.000Z",
-      "summary": "1032 points · 414 comments"
+      "summary": "1033 points · 415 comments"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
@@ -432,7 +480,7 @@
       "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
       "source": "Hacker News",
       "publishedAt": "2026-11-24T06:22:36.000Z",
-      "summary": "283 points · 104 comments"
+      "summary": "297 points · 112 comments"
     },
     {
       "id": "aHR0cHM6Ly90d2l0dGVyLmNvbS9vcGVu",
@@ -576,7 +624,7 @@
       "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
       "source": "Hacker News",
       "publishedAt": "2026-11-22T21:01:16.000Z",
-      "summary": "780 points · 319 comments"
+      "summary": "782 points · 319 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9h",
@@ -643,20 +691,20 @@
       "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
     },
     {
+      "id": "aHR0cHM6Ly9lbi5hbmRyb3MuZGV2L2Js",
+      "title": "I got banned from Lobsters for writing like an LLM",
+      "url": "https://en.andros.dev/blog/94a77341/i-got-banned-from-lobsters-for-writing-like-an-llm/",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-21T17:00:41.000Z",
+      "summary": "9 points · 2 comments"
+    },
+    {
       "id": "aHR0cHM6Ly9jZjAwMy5jZG4uNHNjaWVu",
       "title": "When Do Investors Freak Out? Machine Learning Predictions of Panic Selling",
       "url": "https://cf003.cdn.4science.cloud/4s-assetstore-prod--mit--dspace/135491271555009347152617191879398882264?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%222022_Freakout_JFDS.pdf%22&Expires=1795279331&Signature=fb5qH6sHCE1lKXkktfbwC2ptknwOSNFeH8zIDbFn-zxhDTplLOgSLeNXHvscvzzLV~tAHFe9FKNWj~9AHalQm~4bLhY0-CZhogFQv8xXxNp9840BrXnpJkiaKYQvfIZ3LJhPW4VVSGsMTAPK7f3xJ9vQiTt825VN3tHkTJBgru5VDtftLjTE0xg520HXY5tfJmSiej2TNDcDYiqgpE88hsfQ7lsB3EY7928Pxki0Z-o3XSRGskVZ2jPTyizmdD2~LfOVktJECXzO0gInQJ1Fy1esTzP6itTDCELmGzm2QmY3lOw1TsuaW~xO-Ls9Ex43MgWIiq4qhoz2wHdN~1coVw__&Key-Pair-Id=K1M0LPFHJMTXJX",
       "source": "Hacker News",
       "publishedAt": "2026-11-21T16:59:13.000Z",
       "summary": "1 points · 1 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucmVzZWFyY2hnYXRl",
-      "title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
-      "url": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-20T22:18:20.000Z",
-      "summary": "56 points · 20 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
@@ -667,52 +715,12 @@
       "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubW90aGVyam9uZXMu",
-      "title": "Google workers tell their employer not to punish schools that don't want AI",
-      "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-20T16:59:27.000Z",
-      "summary": "285 points · 230 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9iYWNrcGFja2ZvcmxhcmF2",
-      "title": "Llms.txt and MCP didn't move the needle",
-      "url": "https://backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-20T14:00:23.000Z",
-      "summary": "31 points · 21 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhlZ3VhcmRpYW4u",
-      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-20T13:29:59.000Z",
-      "summary": "531 points · 943 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcmNoaXRlY3RsYWJzLmNv",
-      "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-      "url": "https://architectlabs.com/blog/frostbite",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-20T10:01:41.000Z",
-      "summary": "686 points · 371 comments"
-    },
-    {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
       "title": "Combatting adversarial distillation",
       "url": "https://openai.com/index/combatting-adversarial-distillation",
       "source": "OpenAI",
       "publishedAt": "2026-11-20T10:00:00.000Z",
       "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
-    },
-    {
-      "id": "aHR0cHM6Ly9zaWduYWwub3JnL2Jsb2cv",
-      "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-      "url": "https://signal.org/blog/protecting-your-privacy/",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-20T09:42:16.000Z",
-      "summary": "584 points · 350 comments"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
@@ -905,14 +913,6 @@
       "source": "MIT Tech Review",
       "publishedAt": "2026-11-12T20:16:24.000Z",
       "summary": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group cla"
-    },
-    {
-      "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "source": "Hugging Face",
-      "publishedAt": "2026-11-12T19:07:35.000Z",
-      "summary": ""
     },
     {
       "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9k",
