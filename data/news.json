@@ -1,14 +1,142 @@
 {
-  "updatedAt": "2026-11-28T08:43:35.516Z",
+  "updatedAt": "2026-11-29T08:23:05.065Z",
   "count": 120,
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "url": "https://www.qbitai.com/2026/11/513428.html",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
       "source": "量子位",
-      "publishedAt": "2026-11-28T05:54:46.000Z",
-      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？"
+      "publishedAt": "2026-11-29T06:48:54.000Z",
+      "summary": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-29T06:37:47.000Z",
+      "summary": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9taW5pdG9yY2guZ2l0aHVi",
+      "title": "MiniTorch: A DIY teaching library for machine learning engineers",
+      "url": "https://minitorch.github.io/",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T05:57:44.000Z",
+      "summary": "3 points · 0 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "source": "MarkTechPost",
+      "publishedAt": "2026-11-29T05:22:39.000Z",
+      "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model f"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-29T04:53:48.000Z",
+      "summary": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-29T04:23:23.000Z",
+      "summary": "让安全训练持续获得新的挑战与反馈"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-29T04:20:03.000Z",
+      "summary": "怕是要被Claude给搅黄了"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-29T03:30:12.000Z",
+      "summary": "马斯克：亟需反内鬼机制"
+    },
+    {
+      "id": "aHR0cHM6Ly9naXRodWIuY29tL3dlYmJy",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T02:52:45.000Z",
+      "summary": "24 points · 13 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge AI",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle"
+    },
+    {
+      "id": "aHR0cHM6Ly9jaHJpc3RvcGhtLmdpdGh1",
+      "title": "Interpretable Machine Learning",
+      "url": "https://christophm.github.io/interpretable-ml-book/",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-28T15:08:46.000Z",
+      "summary": "2 points · 0 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-28T14:38:56.000Z",
+      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-28T14:29:15.000Z",
+      "summary": "这两天转投Gemini的有福了！"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-28T14:12:50.000Z",
+      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "url": "https://www.qbitai.com/2026/11/513507.html",
+      "source": "量子位",
+      "publishedAt": "2026-11-28T12:53:02.000Z",
+      "summary": "这还只是热身"
+    },
+    {
+      "id": "aHR0cHM6Ly9tYWxzcGFyay5jb20vYmxv",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-28T11:57:04.000Z",
+      "summary": "305 points · 93 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+      "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+      "source": "MarkTechPost",
+      "publishedAt": "2026-11-28T09:45:33.000Z",
+      "summary": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed. The post Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Mo"
     },
     {
       "id": "aHR0cHM6Ly90d2l0dGVyLmNvbS9zdXBl",
@@ -16,7 +144,7 @@
       "url": "https://twitter.com/superalesha/status/2125682626056839259",
       "source": "Hacker News",
       "publishedAt": "2026-11-28T05:30:51.000Z",
-      "summary": "9 points · 1 comments"
+      "summary": "16 points · 5 comments"
     },
     {
       "id": "aHR0cHM6Ly9tbGhwLnN0YW5mb3JkLmVk",
@@ -27,28 +155,20 @@
       "summary": "1 points · 0 comments"
     },
     {
+      "id": "aHR0cHM6Ly9kcm1haGZvdXouc3Vic3Rh",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-28T01:32:56.000Z",
+      "summary": "223 points · 181 comments"
+    },
+    {
       "id": "aHR0cHM6Ly90d2l0dGVyLmNvbS9pbWp1",
       "title": "Rumor: P equals NP and OpenAI was the lab that solved it",
       "url": "https://twitter.com/imjustnewatai/status/2124999308298567840",
       "source": "Hacker News",
       "publishedAt": "2026-11-27T22:40:16.000Z",
-      "summary": "13 points · 4 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly90aGVzb2FwYm94LmVtYWls",
-      "title": "I'm Scared of AI",
-      "url": "https://thesoapbox.email/archive/3",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-27T17:45:31.000Z",
-      "summary": "211 points · 247 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "url": "https://www.qbitai.com/2026/11/513352.html",
-      "source": "量子位",
-      "publishedAt": "2026-11-27T14:07:33.000Z",
-      "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。"
+      "summary": "13 points · 5 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -64,39 +184,7 @@
       "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
       "source": "Hacker News",
       "publishedAt": "2026-11-27T12:54:11.000Z",
-      "summary": "345 points · 210 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-      "url": "https://www.qbitai.com/2026/11/513346.html",
-      "source": "量子位",
-      "publishedAt": "2026-11-27T11:18:24.000Z",
-      "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
-      "url": "https://www.qbitai.com/2026/11/513320.html",
-      "source": "量子位",
-      "publishedAt": "2026-11-27T07:39:18.000Z",
-      "summary": "淡泊名利，实至名归🎉"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-      "url": "https://www.qbitai.com/2026/11/513305.html",
-      "source": "量子位",
-      "publishedAt": "2026-11-27T07:29:10.000Z",
-      "summary": "网页App双端亮出聊天账单"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "source": "量子位",
-      "publishedAt": "2026-11-27T07:01:20.000Z",
-      "summary": "地图能随时修，记忆能跨任务用"
+      "summary": "360 points · 216 comments"
     },
     {
       "id": "aHR0cHM6Ly9jb25zdHJ1Y3QyMi5jb20v",
@@ -104,39 +192,7 @@
       "url": "https://construct22.com/",
       "source": "Hacker News",
       "publishedAt": "2026-11-27T06:44:34.000Z",
-      "summary": "704 points · 289 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-      "url": "https://www.qbitai.com/2026/11/513194.html",
-      "source": "量子位",
-      "publishedAt": "2026-11-27T04:05:56.000Z",
-      "summary": "企业需要有用的 AI"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-      "url": "https://www.qbitai.com/2026/11/513211.html",
-      "source": "量子位",
-      "publishedAt": "2026-11-27T04:05:18.000Z",
-      "summary": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-      "url": "https://www.qbitai.com/2026/11/513163.html",
-      "source": "量子位",
-      "publishedAt": "2026-11-27T03:53:49.000Z",
-      "summary": "Quickwit查询总耗时降31%，最高降87%"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-      "url": "https://www.qbitai.com/2026/11/513155.html",
-      "source": "量子位",
-      "publishedAt": "2026-11-27T03:45:19.000Z",
-      "summary": "3D生成的竞争重点正在从“能看”转向“能用”"
+      "summary": "734 points · 294 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -153,6 +209,14 @@
       "source": "MarkTechPost",
       "publishedAt": "2026-11-27T03:31:30.000Z",
       "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%. The post Tencent Open-Sources DFly2: Speculative"
+    },
+    {
+      "id": "aHR0cHM6Ly9zY29sYXN0LmNvbQ",
+      "title": "Show HN: Scolast – AI tutor for autodidacts inspired by Bloom's 2 sigma problem",
+      "url": "https://scolast.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-27T00:43:12.000Z",
+      "summary": "1 points · 0 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -176,7 +240,7 @@
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T21:47:45.000Z",
-      "summary": "1118 points · 518 comments"
+      "summary": "1151 points · 541 comments"
     },
     {
       "id": "aHR0cHM6Ly9jaHJoZW5uaW5nLmNvbS9i",
@@ -184,7 +248,7 @@
       "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T19:04:50.000Z",
-      "summary": "145 points · 14 comments"
+      "summary": "146 points · 14 comments"
     },
     {
       "id": "aHR0cHM6Ly9kaXNlYXNlc2N1cmVkYnlh",
@@ -192,7 +256,7 @@
       "url": "https://diseasescuredbyai.com/",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T17:16:41.000Z",
-      "summary": "322 points · 198 comments"
+      "summary": "325 points · 201 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -216,7 +280,7 @@
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T09:44:23.000Z",
-      "summary": "421 points · 333 comments"
+      "summary": "422 points · 336 comments"
     },
     {
       "id": "aHR0cHM6Ly9taWNqbS5jb20vYmxvZy9v",
@@ -224,7 +288,7 @@
       "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T07:33:12.000Z",
-      "summary": "356 points · 358 comments"
+      "summary": "358 points · 358 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -240,7 +304,7 @@
       "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
       "source": "Hacker News",
       "publishedAt": "2026-11-26T03:36:58.000Z",
-      "summary": "510 points · 275 comments"
+      "summary": "512 points · 279 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -272,7 +336,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "source": "Hacker News",
       "publishedAt": "2026-11-25T21:18:02.000Z",
-      "summary": "684 points · 545 comments"
+      "summary": "689 points · 549 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -360,7 +424,7 @@
       "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
       "source": "Hacker News",
       "publishedAt": "2026-11-25T03:47:42.000Z",
-      "summary": "224 points · 84 comments"
+      "summary": "227 points · 84 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cucHJvb2ZhdGxhcy5h",
@@ -368,7 +432,7 @@
       "url": "https://www.proofatlas.ai/open-problems/",
       "source": "Hacker News",
       "publishedAt": "2026-11-25T03:01:36.000Z",
-      "summary": "105 points · 54 comments"
+      "summary": "106 points · 56 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -419,20 +483,12 @@
       "summary": "23 points · 37 comments"
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "Tidal will start banning AI-generated music next month",
-      "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "source": "The Verge AI",
-      "publishedAt": "2026-11-24T17:17:09.000Z",
-      "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen. The move comes just months af"
-    },
-    {
       "id": "aHR0cHM6Ly92YXJpZXR5LmNvbS8yMDI2",
       "title": "Tidal bans AI-generated music",
       "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
       "source": "Hacker News",
       "publishedAt": "2026-11-24T16:12:38.000Z",
-      "summary": "337 points · 346 comments"
+      "summary": "337 points · 348 comments"
     },
     {
       "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9k",
@@ -464,7 +520,7 @@
       "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
       "source": "Hacker News",
       "publishedAt": "2026-11-24T12:40:15.000Z",
-      "summary": "1033 points · 415 comments"
+      "summary": "1033 points · 416 comments"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
@@ -480,7 +536,7 @@
       "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
       "source": "Hacker News",
       "publishedAt": "2026-11-24T06:22:36.000Z",
-      "summary": "297 points · 112 comments"
+      "summary": "298 points · 112 comments"
     },
     {
       "id": "aHR0cHM6Ly90d2l0dGVyLmNvbS9vcGVu",
@@ -579,22 +635,6 @@
       "summary": "1 points · 0 comments"
     },
     {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "27 Cybersecurity Terms to Prepare You for the Age of AI",
-      "url": "https://www.marktechpost.com/2026/11/23/27-ai-cybersecurity-terms/",
-      "source": "MarkTechPost",
-      "publishedAt": "2026-11-23T10:40:16.000Z",
-      "summary": "AI now sits on both sides of the security fight, and the vocabulary has changed with it. IBM’s 2026 Cost of a Data Breach Report found that 1 in 4 malicious breaches were AI-enabled, up 56% year over year. Those breaches cost an average of $6 million, about $1 million above the $"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Architect Labs Unveils Frostbite, an Interaction Net CPU Designed by AI",
-      "url": "https://www.marktechpost.com/2026/11/23/architect-labs-frostbite-ai-designed-cpu-interaction-nets/",
-      "source": "MarkTechPost",
-      "publishedAt": "2026-11-23T10:05:47.000Z",
-      "summary": "Architect Labs introduced Frostbite, an AI-designed CPU that runs interaction nets in hardware. Agents took it from theory to 7 nm GDS, and pre-silicon tests show 4.59x performance per watt over an in-order core. The post Architect Labs Unveils Frostbite, an Interaction Net CPU D"
-    },
-    {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
       "title": "Connected intelligence for in-house legal",
       "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
@@ -659,52 +699,12 @@
       "summary": "95 points · 78 comments"
     },
     {
-      "id": "aHR0cHM6Ly9tb3JldGhhbmFtYWNoaW5l",
-      "title": "A Slinky on an Escalator Is a Weirdly Good Test of LLM Intelligence",
-      "url": "https://morethanamachine.com/posts/slinky-escalator-benchmark/",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-22T07:31:41.000Z",
-      "summary": "31 points · 8 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLnljb21iaW5hdG9y",
-      "title": "Ask HN: What made you pivot your interest to the field of AI?",
-      "url": "https://news.ycombinator.com/item?id=50596564",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-22T05:20:06.000Z",
-      "summary": "5 points · 4 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLm1pdC5lZHUvMjAy",
-      "title": "Learning the Language of Machine Learning",
-      "url": "https://news.mit.edu/2026/learning-language-of-machine-learning-jacob-andreas-1117",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-22T03:27:02.000Z",
-      "summary": "3 points · 0 comments"
-    },
-    {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
       "title": "Perplexity and Intelligence",
       "url": "https://openai.com/index/perplexity-and-intelligence",
       "source": "OpenAI",
       "publishedAt": "2026-11-22T00:00:00.000Z",
       "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
-    },
-    {
-      "id": "aHR0cHM6Ly9lbi5hbmRyb3MuZGV2L2Js",
-      "title": "I got banned from Lobsters for writing like an LLM",
-      "url": "https://en.andros.dev/blog/94a77341/i-got-banned-from-lobsters-for-writing-like-an-llm/",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-21T17:00:41.000Z",
-      "summary": "9 points · 2 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9jZjAwMy5jZG4uNHNjaWVu",
-      "title": "When Do Investors Freak Out? Machine Learning Predictions of Panic Selling",
-      "url": "https://cf003.cdn.4science.cloud/4s-assetstore-prod--mit--dspace/135491271555009347152617191879398882264?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%222022_Freakout_JFDS.pdf%22&Expires=1795279331&Signature=fb5qH6sHCE1lKXkktfbwC2ptknwOSNFeH8zIDbFn-zxhDTplLOgSLeNXHvscvzzLV~tAHFe9FKNWj~9AHalQm~4bLhY0-CZhogFQv8xXxNp9840BrXnpJkiaKYQvfIZ3LJhPW4VVSGsMTAPK7f3xJ9vQiTt825VN3tHkTJBgru5VDtftLjTE0xg520HXY5tfJmSiej2TNDcDYiqgpE88hsfQ7lsB3EY7928Pxki0Z-o3XSRGskVZ2jPTyizmdD2~LfOVktJECXzO0gInQJ1Fy1esTzP6itTDCELmGzm2QmY3lOw1TsuaW~xO-Ls9Ex43MgWIiq4qhoz2wHdN~1coVw__&Key-Pair-Id=K1M0LPFHJMTXJX",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-21T16:59:13.000Z",
-      "summary": "1 points · 1 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
