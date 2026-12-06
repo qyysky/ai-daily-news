@@ -1,7 +1,143 @@
 {
-  "updatedAt": "2026-12-05T08:51:30.341Z",
-  "count": 120,
+  "updatedAt": "2026-12-06T08:37:23.569Z",
+  "count": 119,
   "items": [
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+      "source": "MarkTechPost",
+      "publishedAt": "2026-12-06T04:15:25.000Z",
+      "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Stee"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-06T04:13:24.000Z",
+      "summary": "Agent框架也有苦涩的教训"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "url": "https://www.qbitai.com/2026/12/515585.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-06T04:01:42.000Z",
+      "summary": "皮衣换成了夹克，没变的是面临的危机。"
+    },
+    {
+      "id": "aHR0cHM6Ly9oYXp5cmVzZWFyY2guc3Rh",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-06T02:30:00.000Z",
+      "summary": "61 points · 7 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-05T22:46:47.000Z",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to canc"
+    },
+    {
+      "id": "aHR0cHM6Ly9kMjBiZW5jaC5jb20",
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-05T21:38:56.000Z",
+      "summary": "27 points · 2 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-05T19:49:32.000Z",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed the"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuYW50aHJvcGljLmNv",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-05T17:22:31.000Z",
+      "summary": "1083 points · 730 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "source": "MarkTechPost",
+      "publishedAt": "2026-12-05T15:18:20.000Z",
+      "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Uni"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent y"
+    },
+    {
+      "id": "aHR0cHM6Ly9raWRnZXIuc2l0ZS90aG91",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-05T13:36:57.000Z",
+      "summary": "102 points · 42 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly9naXRodWIuY29tL29wZW5h",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-05T13:06:08.000Z",
+      "summary": "127 points · 59 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-05T09:22:59.000Z",
+      "summary": "循环放进编码器，真的更有用吗？"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-05T09:19:34.000Z",
+      "summary": "Anthropic公开历代Claude训练底牌"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-05T09:13:19.000Z",
+      "summary": "1999年，Agent就得有记忆了"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-05T09:05:18.000Z",
+      "summary": "两条技术路线，寻找四维空间的反例"
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    },
     {
       "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
       "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
@@ -43,28 +179,12 @@
       "summary": "机器的身体可以被丢进火炉，但本事得留下来。"
     },
     {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
-      "url": "https://www.qbitai.com/2026/12/515109.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-05T02:55:22.000Z",
-      "summary": "AI解题就像直接抄答案"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
-      "url": "https://www.qbitai.com/2026/12/515097.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-05T02:22:46.000Z",
-      "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT？"
-    },
-    {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL29wZW5h",
       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "source": "Hacker News",
       "publishedAt": "2026-12-05T01:56:13.000Z",
-      "summary": "184 points · 109 comments"
+      "summary": "253 points · 159 comments"
     },
     {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL29wZW5h",
@@ -80,7 +200,7 @@
       "url": "https://echo.ls/dots-cwc/",
       "source": "Hacker News",
       "publishedAt": "2026-12-05T00:32:42.000Z",
-      "summary": "535 points · 228 comments"
+      "summary": "803 points · 415 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cubmV3c2NpZW50aXN0",
@@ -88,15 +208,15 @@
       "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
       "source": "Hacker News",
       "publishedAt": "2026-12-04T22:01:24.000Z",
-      "summary": "180 points · 27 comments"
+      "summary": "244 points · 52 comments"
     },
     {
-      "id": "aHR0cHM6Ly90d2l0dGVyLmNvbS9NYXJ0",
-      "title": "OpenAI Discloses P=BQP to Intelligence Community",
-      "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
+      "id": "aHR0cHM6Ly96Y29sZHdhdGVyLmdpdGh1",
+      "title": "Audit of 100 Show HN apps: 36% have /llms.txt, only 23% enforce DMARC",
+      "url": "https://zcoldwater.github.io/launch-audit-reports/indie-launch-benchmark-2026/",
       "source": "Hacker News",
-      "publishedAt": "2026-12-04T20:04:12.000Z",
-      "summary": "33 points · 9 comments"
+      "publishedAt": "2026-12-04T20:48:20.000Z",
+      "summary": "13 points · 0 comments"
     },
     {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL25lZWRs",
@@ -104,7 +224,7 @@
       "url": "https://github.com/needlestack/lest-c64",
       "source": "Hacker News",
       "publishedAt": "2026-12-04T19:33:25.000Z",
-      "summary": "119 points · 45 comments"
+      "summary": "128 points · 52 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -128,7 +248,7 @@
       "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News",
       "publishedAt": "2026-12-04T16:00:11.000Z",
-      "summary": "879 points · 603 comments"
+      "summary": "986 points · 671 comments"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
@@ -160,7 +280,7 @@
       "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
       "source": "Hacker News",
       "publishedAt": "2026-12-04T13:52:04.000Z",
-      "summary": "259 points · 148 comments"
+      "summary": "268 points · 151 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cucmVkZGl0LmNvbS9y",
@@ -168,7 +288,7 @@
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "source": "Hacker News",
       "publishedAt": "2026-12-04T13:35:38.000Z",
-      "summary": "595 points · 329 comments"
+      "summary": "614 points · 349 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -187,22 +307,6 @@
       "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M"
     },
     {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
-      "url": "https://www.qbitai.com/2026/12/515055.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-04T10:29:44.000Z",
-      "summary": "全日制博士生可获18万/年助学金"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
-      "url": "https://www.qbitai.com/2026/12/515034.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-04T08:56:51.000Z",
-      "summary": "终于放大招了"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
       "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
       "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
@@ -211,28 +315,12 @@
       "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first "
     },
     {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "坏了，现在连OpenAI也融不到钱了。。。",
-      "url": "https://www.qbitai.com/2026/12/515022.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-04T07:51:25.000Z",
-      "summary": ""
-    },
-    {
       "id": "aHR0cHM6Ly93d3cubm9lbWFtYWcuY29t",
       "title": "Intellectual Debt After Generative AI",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "source": "Hacker News",
       "publishedAt": "2026-12-04T07:24:44.000Z",
-      "summary": "569 points · 387 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-      "url": "https://www.qbitai.com/2026/12/515018.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-04T06:37:47.000Z",
-      "summary": ""
+      "summary": "699 points · 478 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -248,7 +336,7 @@
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
       "source": "Hacker News",
       "publishedAt": "2026-12-04T04:14:12.000Z",
-      "summary": "362 points · 337 comments"
+      "summary": "371 points · 346 comments"
     },
     {
       "id": "aHR0cHM6Ly9kcmF3c29sdmUuY29tL2Js",
@@ -256,7 +344,7 @@
       "url": "https://drawsolve.com/blog/building-with-ai",
       "source": "Hacker News",
       "publishedAt": "2026-12-04T00:55:48.000Z",
-      "summary": "850 points · 466 comments"
+      "summary": "873 points · 487 comments"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
@@ -323,36 +411,12 @@
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "My AI shopping agent failed me on Black Friday",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-03T17:42:52.000Z",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailer"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "LinkedIn still has a ton of AI posts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-03T17:30:05.000Z",
-      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility"
-    },
-    {
       "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
       "title": "The latest AI news we announced in November 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "source": "Google AI Blog",
       "publishedAt": "2026-12-03T17:00:00.000Z",
       "summary": "Here are Google’s latest AI updates from November 2026"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-03T16:24:27.000Z",
-      "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing t"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -411,14 +475,6 @@
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
     },
     {
-      "id": "aHR0cHM6Ly9tYWNjdXMuZnIvZW4vaWNl",
-      "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
-      "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-03T10:20:19.000Z",
-      "summary": "48 points · 0 comments"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
       "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
       "url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
@@ -432,7 +488,7 @@
       "url": "https://ai-killchain.airwars.org",
       "source": "Hacker News",
       "publishedAt": "2026-12-03T08:18:38.000Z",
-      "summary": "546 points · 456 comments"
+      "summary": "547 points · 463 comments"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
@@ -464,7 +520,7 @@
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "source": "Hacker News",
       "publishedAt": "2026-12-02T21:26:00.000Z",
-      "summary": "998 points · 236 comments"
+      "summary": "1002 points · 238 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cuZHdhcmtlc2guY29t",
@@ -472,7 +528,7 @@
       "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "source": "Hacker News",
       "publishedAt": "2026-12-02T20:28:54.000Z",
-      "summary": "877 points · 565 comments"
+      "summary": "881 points · 568 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -520,23 +576,7 @@
       "url": "https://eugenrochko.com/robots",
       "source": "Hacker News",
       "publishedAt": "2026-12-02T14:34:39.000Z",
-      "summary": "497 points · 722 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
-      "url": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
-      "source": "MarkTechPost",
-      "publishedAt": "2026-12-02T14:24:20.000Z",
-      "summary": "The cheapest AWS alternatives in December 2026 are DigitalOcean, Akamai Cloud, Vultr, Oracle Cloud and OVHcloud for servers. For storage, use Cloudflare R2 and Backblaze B2. For GPUs, use RunPod and Lambda. You can check Live GPU pricing: GPU Leaderboard · Chrome extension: GPU L"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-      "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
-      "source": "MarkTechPost",
-      "publishedAt": "2026-12-02T13:42:13.000Z",
-      "summary": "Alibaba’s Qwen team has released Qwen-Audio-3.1-Live, a full-duplex speech model for live calls and task work. Qwen-Audio-3.1-Live is a hosted voice service that listens, speaks and hands work to a backend model at once. According to the launch post on X, it supports custom backe"
+      "summary": "497 points · 723 comments"
     },
     {
       "id": "aHR0cHM6Ly96bWlldnNhLm9yZy9wb3N0",
@@ -544,7 +584,7 @@
       "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
       "source": "Hacker News",
       "publishedAt": "2026-12-02T11:52:13.000Z",
-      "summary": "447 points · 304 comments"
+      "summary": "448 points · 304 comments"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
@@ -552,7 +592,7 @@
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI",
       "publishedAt": "2026-12-02T08:00:00.000Z",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
     },
     {
       "id": "aHR0cHM6Ly9zaW1vbndpbGxpc29uLm5l",
@@ -560,7 +600,7 @@
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "source": "Hacker News",
       "publishedAt": "2026-12-02T01:56:11.000Z",
-      "summary": "470 points · 201 comments"
+      "summary": "472 points · 201 comments"
     },
     {
       "id": "aHR0cHM6Ly9tYWNoaW5lbGVhcm5pbmdt",
@@ -609,14 +649,6 @@
       "source": "Hugging Face",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "summary": ""
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhlZ3VhcmRpYW4u",
-      "title": "OpenAI frontier model cracks UK's most sophisticated cyber-test in five hours",
-      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-01T18:48:05.000Z",
-      "summary": "14 points · 0 comments"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
@@ -760,7 +792,7 @@
       "url": "https://weights-as-code.pages.dev/",
       "source": "Hacker News",
       "publishedAt": "2026-11-30T13:00:19.000Z",
-      "summary": "534 points · 189 comments"
+      "summary": "535 points · 189 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
@@ -809,54 +841,6 @@
       "source": "Hacker News",
       "publishedAt": "2026-11-30T04:12:57.000Z",
       "summary": "39 points · 20 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
-    },
-    {
-      "id": "aHR0cHM6Ly9taW5pdG9yY2guZ2l0aHVi",
-      "title": "MiniTorch: A DIY teaching library for machine learning engineers",
-      "url": "https://minitorch.github.io/",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T05:57:44.000Z",
-      "summary": "3 points · 0 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9naXRodWIuY29tL3dlYmJy",
-      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
-      "url": "https://github.com/webbrain-one/webbrain",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T02:52:45.000Z",
-      "summary": "32 points · 13 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLnljb21iaW5hdG9y",
-      "title": "Ask HN: Why haven't LLMs made any CS breakthroughs?",
-      "url": "https://news.ycombinator.com/item?id=50680919",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-28T19:03:21.000Z",
-      "summary": "11 points · 5 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9jaHJpc3RvcGhtLmdpdGh1",
-      "title": "Interpretable Machine Learning",
-      "url": "https://christophm.github.io/interpretable-ml-book/",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-28T15:08:46.000Z",
-      "summary": "2 points · 0 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9tYWxzcGFyay5jb20vYmxv",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-28T11:57:04.000Z",
-      "summary": "323 points · 99 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -961,6 +945,14 @@
       "source": "Google AI Blog",
       "publishedAt": "2026-11-11T18:00:00.000Z",
       "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions."
+    },
+    {
+      "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
+      "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-11-11T16:00:00.000Z",
+      "summary": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist."
     }
   ]
 }
