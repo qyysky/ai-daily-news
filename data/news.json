@@ -1,14 +1,166 @@
 {
-  "updatedAt": "2026-12-18T06:19:45.322Z",
-  "count": 120,
+  "updatedAt": "2026-12-19T05:57:43.358Z",
+  "count": 119,
   "items": [
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+      "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "source": "MarkTechPost",
+      "publishedAt": "2026-12-19T01:33:27.000Z",
+      "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model "
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-18T23:04:08.000Z",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporaril"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-18T22:37:33.000Z",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"rev"
+    },
+    {
+      "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+      "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "source": "MarkTechPost",
+      "publishedAt": "2026-12-18T14:43:28.000Z",
+      "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biome"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-18T14:40:25.000Z",
+      "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-18T13:33:17.000Z",
+      "summary": "大Bench理论是对的"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-18T13:00:03.000Z",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. "
+    },
+    {
+      "id": "aHR0cHM6Ly9naXRodWIuY29tL2Rlc3Rl",
+      "title": "Open-source machine learning fake news detector",
+      "url": "https://github.com/deste04/fake-news-checker",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-18T12:56:26.000Z",
+      "summary": "1 points · 0 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+      "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+      "source": "MarkTechPost",
+      "publishedAt": "2026-12-18T11:58:44.000Z",
+      "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost."
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-18T09:38:37.000Z",
+      "summary": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-18T09:38:27.000Z",
+      "summary": "Livo要做仿生大脑。"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-18T09:32:41.000Z",
+      "summary": "还是算力的问题"
+    },
+    {
+      "id": "aHR0cHM6Ly9oYW1lbC5kZXYvYmxvZy9w",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-18T08:44:07.000Z",
+      "summary": "514 points · 182 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
+      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+      "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+      "source": "MarkTechPost",
+      "publishedAt": "2026-12-18T08:24:50.000Z",
+      "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on Mark"
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "url": "https://arxiv.org/abs/2612.28743",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-18T07:55:04.000Z",
+      "summary": "60 points · 60 comments"
+    },
     {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL3dlYi1j",
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "url": "https://github.com/web-casa/divemakeup",
       "source": "Hacker News",
       "publishedAt": "2026-12-18T05:30:04.000Z",
-      "summary": "18 points · 2 comments"
+      "summary": "280 points · 122 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -20,83 +172,11 @@
     },
     {
       "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed dupli"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Reliable Activation Steering under Sampling",
-      "url": "https://arxiv.org/abs/2612.27282",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from st"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "url": "https://arxiv.org/abs/2612.27320",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specifie"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "url": "https://arxiv.org/abs/2612.27331",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and "
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "url": "https://arxiv.org/abs/2612.27408",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-      "url": "https://arxiv.org/abs/2612.27429",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "summary": "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by s"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
-      "url": "https://arxiv.org/abs/2612.27533",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "summary": "arXiv:2612.27533v1 Announce Type: new Abstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "acumen: optimizing package-specific agentic skills",
-      "url": "https://arxiv.org/abs/2612.27552",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "summary": "arXiv:2612.27552v1 Announce Type: new Abstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on releva"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-      "url": "https://arxiv.org/abs/2612.27557",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "summary": "arXiv:2612.27557v1 Announce Type: new Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algori"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2",
-      "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
-      "url": "https://arxiv.org/abs/2612.27575",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "summary": "arXiv:2612.27575v1 Announce Type: new Abstract: Generative AI has dramatically lowered the cost of producing content that is internally coherent and semantically plausible, eroding the discriminative signals on which automated fact-checking has historically relied. We argue that "
+      "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+      "url": "https://arxiv.org/abs/2611.29513",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-18T03:46:18.000Z",
+      "summary": "29 points · 2 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -113,6 +193,62 @@
       "source": "The Verge AI",
       "publishedAt": "2026-12-18T02:01:55.000Z",
       "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of b"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
+      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+      "url": "https://www.qbitai.com/2026/12/517852.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-18T00:55:23.000Z",
+      "summary": "还能兼容92号汽油"
+    },
+    {
+      "id": "aHR0cHM6Ly9naXRodWIuY29tLzEyMTIz",
+      "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+      "url": "https://github.com/12123124/0prompt",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-18T00:26:19.000Z",
+      "summary": "15 points · 2 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": ""
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -184,7 +320,7 @@
       "url": "https://www.impulselabs.ai/",
       "source": "Hacker News",
       "publishedAt": "2026-12-17T15:08:05.000Z",
-      "summary": "29 points · 3 comments"
+      "summary": "31 points · 3 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
@@ -251,28 +387,12 @@
       "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地"
     },
     {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "url": "https://www.qbitai.com/2026/12/517780.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-17T09:49:46.000Z",
-      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
       "title": "These 10 charts show what changed in AI in 2026",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "source": "MIT Tech Review",
       "publishedAt": "2026-12-17T09:40:09.000Z",
       "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and c"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-      "url": "https://www.qbitai.com/2026/12/517765.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-17T09:34:39.000Z",
-      "summary": ""
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -283,44 +403,12 @@
       "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Suppor"
     },
     {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
-      "url": "https://www.qbitai.com/2026/12/517698.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-17T07:50:00.000Z",
-      "summary": "亚马逊云科技提出「纵深信任」"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
-      "url": "https://www.qbitai.com/2026/12/517693.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-17T06:04:03.000Z",
-      "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
-      "url": "https://www.qbitai.com/2026/12/517687.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-17T05:39:59.000Z",
-      "summary": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
       "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
       "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
       "source": "MarkTechPost",
       "publishedAt": "2026-12-17T05:25:14.000Z",
       "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision "
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJpdGFpLmNvbS8y",
-      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
-      "url": "https://www.qbitai.com/2026/12/517675.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-17T03:24:00.000Z",
-      "summary": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%"
     },
     {
       "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
@@ -371,28 +459,12 @@
       "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, "
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T18:20:59.000Z",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let sch"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T16:33:19.000Z",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuZmFzdC5haS9wb3N0",
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "source": "Hacker News",
       "publishedAt": "2026-12-16T16:23:17.000Z",
-      "summary": "620 points · 262 comments"
+      "summary": "629 points · 272 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cuYWxsc3RhdGUuY29t",
@@ -400,7 +472,7 @@
       "url": "https://www.allstate.com/serviceupdate",
       "source": "Hacker News",
       "publishedAt": "2026-12-16T16:22:03.000Z",
-      "summary": "550 points · 406 comments"
+      "summary": "555 points · 408 comments"
     },
     {
       "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
@@ -416,23 +488,7 @@
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "Hacker News",
       "publishedAt": "2026-12-16T15:54:59.000Z",
-      "summary": "620 points · 261 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhldmVyZ2UuY29t",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T15:45:27.000Z",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in r"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
-      "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
-      "source": "MarkTechPost",
-      "publishedAt": "2026-12-16T15:27:54.000Z",
-      "summary": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared"
+      "summary": "625 points · 264 comments"
     },
     {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL3NhYWRr",
@@ -440,7 +496,7 @@
       "url": "https://github.com/saadkamal/opensky",
       "source": "Hacker News",
       "publishedAt": "2026-12-16T15:19:06.000Z",
-      "summary": "597 points · 154 comments"
+      "summary": "607 points · 158 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
@@ -475,20 +531,12 @@
       "summary": ""
     },
     {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
-      "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
-      "source": "MarkTechPost",
-      "publishedAt": "2026-12-16T11:04:07.000Z",
-      "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents a"
-    },
-    {
       "id": "aHR0cHM6Ly9yYWRhaWJlbmNoLm9yZy9h",
       "title": "Are radiologists out of a job? I tested 8 AI models to find out",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "source": "Hacker News",
       "publishedAt": "2026-12-16T11:02:32.000Z",
-      "summary": "576 points · 348 comments"
+      "summary": "577 points · 349 comments"
     },
     {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL3lhemlu",
@@ -496,7 +544,7 @@
       "url": "https://github.com/yazinsai/localgpt",
       "source": "Hacker News",
       "publishedAt": "2026-12-16T04:35:52.000Z",
-      "summary": "41 points · 14 comments"
+      "summary": "42 points · 14 comments"
     },
     {
       "id": "aHR0cHM6Ly9rcmVic29uc2VjdXJpdHku",
@@ -504,15 +552,7 @@
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Hacker News",
       "publishedAt": "2026-12-16T03:26:39.000Z",
-      "summary": "518 points · 296 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
-      "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
-      "source": "MarkTechPost",
-      "publishedAt": "2026-12-16T02:12:42.000Z",
-      "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial. The post Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer"
+      "summary": "524 points · 298 comments"
     },
     {
       "id": "aHR0cHM6Ly9ibG9nLnZveWFnZWFpLmNv",
@@ -520,15 +560,7 @@
       "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "source": "Hacker News",
       "publishedAt": "2026-12-16T01:42:12.000Z",
-      "summary": "200 points · 104 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubWFya3RlY2hwb3N0",
-      "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
-      "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
-      "source": "MarkTechPost",
-      "publishedAt": "2026-12-16T01:13:58.000Z",
-      "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks. The post Alibaba Open-Sources OpenGuard"
+      "summary": "203 points · 106 comments"
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
@@ -560,15 +592,7 @@
       "url": "https://news.ycombinator.com/item?id=50910593",
       "source": "Hacker News",
       "publishedAt": "2026-12-15T20:55:03.000Z",
-      "summary": "15 points · 11 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9naXRodWIuY29tL2Rlc3Rl",
-      "title": "Fake News Checker with Machine Learning",
-      "url": "https://github.com/deste04/fake-news-checker",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-15T18:16:16.000Z",
-      "summary": "1 points · 0 comments"
+      "summary": "16 points · 11 comments"
     },
     {
       "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
@@ -580,19 +604,19 @@
     },
     {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
       "publishedAt": "2026-12-15T18:00:00.000Z",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
     },
     {
       "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
@@ -608,7 +632,7 @@
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "source": "Hacker News",
       "publishedAt": "2026-12-15T16:19:24.000Z",
-      "summary": "250 points · 128 comments"
+      "summary": "251 points · 128 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -656,7 +680,7 @@
       "url": "https://go.dev/blog/llm-era",
       "source": "Hacker News",
       "publishedAt": "2026-12-15T14:53:47.000Z",
-      "summary": "527 points · 199 comments"
+      "summary": "533 points · 199 comments"
     },
     {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL2x5bXZp",
@@ -664,7 +688,7 @@
       "url": "https://github.com/lymvista/DeskDive",
       "source": "Hacker News",
       "publishedAt": "2026-12-15T14:07:37.000Z",
-      "summary": "34 points · 8 comments"
+      "summary": "36 points · 8 comments"
     },
     {
       "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
@@ -715,36 +739,12 @@
       "summary": ""
     },
     {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-14T20:00:00.000Z",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
       "title": "We might be easier to clone than we think",
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "source": "MIT Tech Review",
       "publishedAt": "2026-12-14T18:07:49.000Z",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), "
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
     },
     {
       "id": "aHR0cHM6Ly9jbG91ZC5nb29nbGUuY29t",
@@ -760,7 +760,7 @@
       "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
       "source": "Hacker News",
       "publishedAt": "2026-12-14T16:01:18.000Z",
-      "summary": "161 points · 30 comments"
+      "summary": "162 points · 30 comments"
     },
     {
       "id": "aHR0cHM6Ly9uZXdzLnljb21iaW5hdG9y",
@@ -768,7 +768,7 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "source": "Hacker News",
       "publishedAt": "2026-12-14T14:50:12.000Z",
-      "summary": "682 points · 769 comments"
+      "summary": "687 points · 774 comments"
     },
     {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL3phY2gw",
@@ -776,15 +776,7 @@
       "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
       "source": "Hacker News",
       "publishedAt": "2026-12-14T14:02:47.000Z",
-      "summary": "36 points · 2 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+      "summary": "37 points · 2 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
@@ -808,31 +800,7 @@
       "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "source": "Hacker News",
       "publishedAt": "2026-12-14T01:37:28.000Z",
-      "summary": "587 points · 817 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2lu",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+      "summary": "588 points · 818 comments"
     },
     {
       "id": "aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJl",
@@ -849,6 +817,14 @@
       "source": "Hacker News",
       "publishedAt": "2026-12-13T19:32:22.000Z",
       "summary": "1 points · 0 comments"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuc2NpZW50aWZpY2Ft",
+      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+      "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-13T08:13:05.000Z",
+      "summary": "14 points · 6 comments"
     },
     {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL29wZW5h",
@@ -883,44 +859,12 @@
       "summary": "790 points · 220 comments"
     },
     {
-      "id": "aHR0cHM6Ly93d3cuYmxvb21iZXJnLmNv",
-      "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-12T05:36:53.000Z",
-      "summary": "28 points · 6 comments"
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
       "title": "Why dim software factories are the way forward",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "source": "MIT Tech Review",
       "publishedAt": "2026-12-11T18:23:07.000Z",
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxur"
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI1",
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-11T17:12:56.000Z",
-      "summary": "232 points · 43 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9pbXBpZGV2LnN1YnN0YWNr",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-11T12:28:05.000Z",
-      "summary": "2105 points · 1024 comments"
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuZmFjZS5jby8",
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-11T08:57:01.000Z",
-      "summary": "1012 points · 185 comments"
     },
     {
       "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
@@ -961,6 +905,54 @@
       "source": "Google AI Blog",
       "publishedAt": "2026-12-10T17:00:00.000Z",
       "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+    },
+    {
+      "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+    },
+    {
+      "id": "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9i",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T09:18:08.000Z",
+      "summary": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+    },
+    {
+      "id": "aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5v",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Tech Review",
+      "publishedAt": "2026-12-09T14:54:05.000Z",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former "
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJl",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Tech Review",
+      "publishedAt": "2026-12-09T14:22:13.000Z",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process o"
     }
   ]
 }
